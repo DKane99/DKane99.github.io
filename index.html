@@ -1,68 +1,102 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>DKane99 · Dylan Kane — V6 Tech Brand</title><meta name="description" content="DKane99 V6 匿名技术品牌站首页。"/><meta name="theme-color" content="#050814"/>
-<meta property="og:title" content="DKane99 · Dylan Kane — V6 Tech Brand"/><meta property="og:description" content="DKane99 V6 匿名技术品牌站首页。"/>
-<meta property="og:image" content="https://dkane99.github.io/assets/og-cover.svg"/><meta property="og:type" content="website"/>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/><link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="assets/style.css"/>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dylan Kane · 全栈工程师 | DKane99 个人博客</title><meta name="description" content="全栈工程师 Dylan Kane 的个人博客：嵌入式软件、硬件 AI、AI 应用与智能体项目，技术文章、视频与服务。">
+<meta name="theme-color" content="#faf7f0">
+<meta property="og:title" content="Dylan Kane · 全栈工程师 | DKane99 个人博客"><meta property="og:description" content="全栈工程师 Dylan Kane 的个人博客：嵌入式软件、硬件 AI、AI 应用与智能体项目，技术文章、视频与服务。">
+<meta property="og:image" content="https://dkane99.github.io/assets/og-cover.svg"><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
 </head><body>
-<div class="scroll-progress" id="scrollProgress"></div><div class="grid-bg"></div><div class="noise"></div><div class="mouse-glow"></div><div class="orb a"></div><div class="orb b"></div>
-<div class="nav-wrap"><div class="container"><nav>
-<a class="brand" href="index.html"><div class="mark"><img src="assets/logo.svg" alt="DKane99 logo"/></div><div><small>Anonymous Tech Brand</small><strong>DKane99 / Dylan Kane</strong></div></a>
-<div class="nav-links"><a class="active" href="index.html">品牌首页</a><a class="" href="projects.html">项目</a><a class="" href="notes.html">Lab Notes</a><a class="" href="snippets.html">代码片段</a><a class="" href="brand.html">Brand</a></div><div class="nav-actions"><button class="icon-btn" id="commandBtn">⌘</button><button class="icon-btn" id="themeBtn">☾</button></div>
-</nav></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img class="mark" src="assets/logo.svg" alt="DKane99 标志"><span>Dylan Kane<small>Full-Stack Engineer</small></span></a>
+<nav class="nav-links" id="navLinks"><a href="index.html" class=active>首页</a><a href="notes.html">博客</a><a href="works.html">项目</a><a href="videos.html">视频</a><a href="services.html">服务</a><a href="about.html">关于我</a></nav>
+<div class="nav-tools">
+<a class="tool-btn upload-btn" href="resume.html">查看简历</a>
+<a class="tool-btn" href="about.html#contact">联系我</a>
+<button class="tool-btn" id="themeBtn">深色</button>
+<button class="tool-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="打开菜单">菜单</button>
+</div></div></header>
 <main>
-<section class="hero container">
-<div class="reveal">
-<div class="eyebrow"><span class="pulse"></span> V6 · BRAND SYSTEM ONLINE · PRIVACY MODE ENABLED</div>
-<h1><span class="gradient">DKane99</span><br/>Dylan Kane</h1>
-<p class="subline">匿名技术品牌站 · 私人实验室的公开入口</p>
-<div class="typing-line"><span id="typing"></span><span class="typing-caret"></span></div>
-<p class="lead">V6 把站点进一步做成“品牌 + 作品集 + 技术博客 + 代码仓库入口”的统一系统。它不是公开简历，而是一个长期可维护的数字技术人格。</p>
-<div class="hero-tags"><span class="tag">Anonymous Identity</span><span class="tag">System Portfolio</span><span class="tag">Lab Notes</span><span class="tag">Code Snippets</span><span class="tag">Brand Kit</span></div>
-<div class="cta"><a class="btn primary" href="projects.html">进入项目区</a><a class="btn" href="notes.html">阅读 Lab Notes</a><button class="btn" onclick="openCommand()">⌘ Command</button></div>
+
+<section class="wrap"><div class="profile-hero">
+<div>
+<div class="open-badge"><i></i>全栈工程师 · 求职卖点 <span class="todo">先空着</span></div>
+<div class="hello">Hello, I'm Dylan Kane</div>
+<h1>全栈工程师，<br>把想法做成<span class="hl">产品</span>。</h1>
+<p class="intro">主线是 <strong>嵌入式软件、硬件 AI 开发、AI 应用开发和 AI 智能体开发</strong>；AI 视觉、CAD、机械也会，是副线。这个博客记录我做过的项目、踩过的坑和学到的东西——给雇主看能力，给粉丝看过程，给客户看交付。</p>
+<div class="cta-row"><a class="btn primary" href="resume.html">查看简历 →</a><a class="btn" href="works.html">看项目作品</a><a class="btn" href="videos.html">▶ 看我的视频</a></div>
 </div>
-<div class="hero-shell reveal" id="tiltCard">
-<div class="visual-core"><div class="ring3"></div><div class="ring2"></div><div class="ring"></div><div class="cross"></div><div class="scanline"></div>
-<div class="core-avatar"><img src="assets/sigil.svg" alt="DKane99 sigil"/></div>
-<div class="hud"><div><strong>DKane99 Sigil</strong><small>Digital Persona · V6 Identity Core</small></div><div class="hud-status"><div class="badge">STATUS: ONLINE</div><div class="badge">IDENTITY: REDACTED</div></div></div></div>
-<div class="float-panel float-a"><b>V6 Upgrade</b>brand kit · long-form cases<br/>notes · snippets · copy code</div>
-<div class="float-panel float-b"><span class="x">const</span> identity = {<br/>&nbsp;&nbsp;alias: <span class="z">"DKane99"</span>,<br/>&nbsp;&nbsp;persona: <span class="z">"Dylan Kane"</span>,<br/>&nbsp;&nbsp;mode: <span class="z">"private public lab"</span><br/>};<br/><span class="y">ship</span>(identity.system);</div>
+<aside class="profile-card reveal">
+<div class="avatar-big">DK</div>
+<h2>Dylan Kane</h2><p class="role">全栈工程师 · DKane99<br><span class="todo">真名 / 学校 / 专业待填</span></p>
+<dl class="profile-facts">
+<div><dt>主方向</dt><dd>嵌入式软件 · 硬件 AI</dd></div>
+<div><dt>核心技能</dt><dd>AI 应用 · AI 智能体 · 全栈</dd></div>
+<div><dt>求职卖点</dt><dd class="todo">先空着，待定</dd></div>
+<div><dt>副线技能</dt><dd>AI 视觉 · CAD · 机械</dd></div>
+</dl>
+<div class="social-row"><a href="https://github.com/DKane99">GitHub</a><a href="videos.html">B站 <span class="todo">待填</span></a><a href="videos.html">抖音 <span class="todo">待填</span></a><a href="videos.html">小红书 <span class="todo">待填</span></a></div>
+</aside></div></section>
+
+<section class="wrap" style="padding-top:0"><div class="audience-grid">
+<div class="audience dark reveal"><span class="k">For Employers · 雇主 / HR</span>
+<h3>先看项目，再聊岗位</h3>
+<p>求职卖点还在整理，先空着。项目有拆解，博客有记录，能力看做出来的东西。</p>
+<div class="cta-row"><a class="btn primary" href="resume.html">在线简历</a><a class="btn" href="works.html" style="border-color:rgba(245,241,230,.35);color:#f5f1e6">项目作品</a></div></div>
+<div class="audience reveal"><span class="k">For Followers & Clients · 粉丝 / 客户</span>
+<h3>看我做东西，找我做东西</h3>
+<p>视频记录开发与创作过程，博客沉淀方法。CAD 图纸、AI 短片、网站工具，都可以找我。</p>
+<div class="cta-row"><a class="btn primary" href="videos.html">视频专区</a><a class="btn" href="services.html">服务与合作</a></div></div>
 </div></section>
-<section><div class="container">
-<div class="section-head reveal"><div class="section-kicker">V6 Modules</div><h2 class="section-title">从单页作品集，升级成真正的技术品牌站</h2><p class="section-desc">首页只负责表达“你是谁的技术版本”。项目、笔记、代码和品牌规范全部拆分到独立页面，让站点更像一个持续生长的个人实验室。</p></div>
-<div class="grid3">
-<a class="card reveal" href="projects.html"><small>01 · PROJECT CASES</small><h3>项目详情长页</h3><p>每个代表系统都有独立详情页，包含问题、架构、技术模块、工程挑战、验证逻辑与当前状态。</p></a>
-<a class="card reveal" href="notes.html"><small>02 · LAB NOTES</small><h3>博客 / 实验日志</h3><p>用短文记录系统思考、部署经验、调试方法与匿名技术品牌的长期维护策略。</p></a>
-<a class="card reveal" href="snippets.html"><small>03 · CODE SNIPPETS</small><h3>代码片段库</h3><p>加入分类筛选与一键复制，让网站直接展示可复用代码，而不是只列技能名。</p></a>
-<a class="card reveal" href="brand.html"><small>04 · BRAND KIT</small><h3>独立品牌资产页</h3><p>集中展示 Brand Mark、Digital Sigil、Wordmark、色彩和使用规则。</p></a>
-<div class="card reveal"><small>05 · PRIVACY</small><h3>匿名优先</h3><p>不展示真实姓名、学校、公司、邮箱、手机号或证件照，仅保留公开技术人格。</p></div>
-<div class="card reveal"><small>06 · COMMAND UX</small><h3>命令面板</h3><p>按 <strong>/</strong> 或 <strong>Ctrl + K</strong> 呼出快捷导航，继续保持开发者工具式体验。</p></div>
-</div></div></section>
-<section><div class="container"><div class="grid2">
-<div class="terminal reveal"><div class="term-head"><span class="dotr"></span><span class="doty"></span><span class="dotg"></span></div><div class="term-body"><span class="term-cmd">$ whoami</span>
-<span class="term-key">DKane99</span> : anonymous system builder
 
-<span class="term-cmd">$ cat principles.txt</span>
-1. 不公开现实身份，只公开技术人格。
-2. 模型不是终点，部署才是开始。
-3. 模块不是系统，闭环才有价值。
-4. 记录不是负担，是未来复用的接口。
-5. 品牌不是包装，是长期技术积累的索引。
+<section class="wrap"><div class="sec-head reveal"><div><span class="label">Selected Projects</span><h2>精选项目</h2></div>
+<p class="desc">全栈应用、AI 智能体、嵌入式各一件，主线优先。点开看背景、做法和结果。</p></div>
+<div class="works-grid" id="featuredWorks"></div>
+<div class="cta-row" style="margin-top:28px"><a class="btn" href="works.html">全部项目 →</a></div></section>
 
-<span class="term-cmd">$ echo status</span>
-<span class="term-ok">BUILDING · DEBUGGING · WRITING · SHIPPING</span></div></div>
-<div class="arch-list reveal"><div class="arch-item"><strong>AI / Vision</strong><span>Detection · Tracking · Visual Understanding · Model Deployment</span></div><div class="arch-item"><strong>Embedded</strong><span>MCU · Drivers · Interfaces · Timing · Hardware/Software Debug</span></div><div class="arch-item"><strong>Robotics</strong><span>Perception · Control · Integration · Feedback Loop</span></div><div class="arch-item"><strong>Agent Systems</strong><span>Multimodal Input · Intent · Tool Use · Interaction</span></div></div>
+<section class="wrap"><div class="sec-head reveal"><div><span class="label">Blog · 最新文章</span><h2>博客</h2></div>
+<p class="desc">写给雇主的深度，也写给粉丝的干货。视频讲过程，博客留方法。</p></div>
+<div class="blog-list"><a class="blog-row reveal" href="note-system-thinking.html"><span class="meta"><span class="chip">工程思考</span><span>6 分钟阅读</span></span>
+<span><h3>为什么我更在意系统是否跑通</h3><p>离线指标很好看，不等于工程结果可用。真正困难的往往是模块边界、接口、数据和联调。</p></span><span class="go">→</span></a><a class="blog-row reveal" href="note-edge-deployment.html"><span class="meta"><span class="chip">AI 部署</span><span>5 分钟阅读</span></span>
+<span><h3>从训练环境到部署环境，最容易忽略什么</h3><p>格式、资源、前后处理、设备差异和可观测性，常常比调模型本身更关键。</p></span><span class="go">→</span></a><a class="blog-row reveal" href="note-anonymous-brand.html"><span class="meta"><span class="chip">个人品牌</span><span>4 分钟阅读</span></span>
+<span><h3>为什么我开始认真经营个人博客</h3><p>项目会过期，记录不会。博客是给雇主、粉丝和未来的自己看的长期证据。</p></span><span class="go">→</span></a></div></section>
+
+<section class="wrap"><div class="sec-head reveal"><div><span class="label">Coming Soon · 内容计划</span><h2>接下来写什么</h2></div>
+<p class="desc">选题已经排好，每篇都对应一个真实项目，也会同步做成视频。</p></div>
+<div class="blog-list"><div class="blog-row planned reveal"><span class="meta"><span class="chip">开发记录</span><span>即将发布</span></span>
+<span><h3>ESP32 智慧教室：PID 调光从仿真到真机</h3><p>毕业设计全过程复盘：照度闭环、FreeRTOS 任务划分和踩过的坑。</p></span><span class="go">…</span></div><div class="blog-row planned reveal"><span class="meta"><span class="chip">工具实战</span><span>即将发布</span></span>
+<span><h3>6 页 A0 建筑图 PDF 转可编辑 CAD，我是怎么做到的</h3><p>矢量复刻 + 文字重建的完整方法，附可复用流程。</p></span><span class="go">…</span></div><div class="blog-row planned reveal"><span class="meta"><span class="chip">视频复盘</span><span>即将发布</span></span>
+<span><h3>《墨染年味》AI 短片：分镜、提示词与剪辑复盘</h3><p>150 秒水墨短片的制作全记录，提示词怎么润色、节奏怎么卡。</p></span><span class="go">…</span></div></div></section>
+
+<section class="wrap"><div class="sec-head reveal"><div><span class="label">Skills</span><h2>技能版图</h2></div>
+<p class="desc">主线：嵌入式软件、硬件 AI、AI 应用与智能体。AI 视觉、CAD、机械是副线，AI 视频简单带过。</p></div>
+<div class="skill-groups">
+<div class="skill-group reveal"><h3>全栈与 AI 应用（主线）</h3><div class="skill-tags"><span>前端 / 后端开发</span><span>AI 应用开发</span><span>AI 智能体开发</span><span>API 与数据库</span><span>部署上线</span></div></div>
+<div class="skill-group reveal"><h3>嵌入式与硬件 AI（主线）</h3><div class="skill-tags"><span>嵌入式软件</span><span>ESP32 / FreeRTOS</span><span>硬件 AI 开发</span><span>传感器与 PID 控制</span><span>边缘推理</span></div></div>
+<div class="skill-group reveal"><h3>副线技能</h3><div class="skill-tags"><span>AI 视觉</span><span>CAD 建模</span><span>机械设计</span><span>AI 视频（简单提一句）</span></div></div>
+</div></section>
+
+<section class="wrap"><div class="contact-band reveal"><div>
+<h2>有岗位，或有项目？<br>聊聊。</h2>
+<p>全栈、嵌入式、AI 应用与智能体相关岗位或项目，都欢迎联系。说明来意，回复更快。</p></div>
+<div class="contact-list">
+<a href="resume.html"><span>在线简历</span><span>→</span></a>
+<a href="https://github.com/DKane99"><span>GitHub · DKane99</span><span>↗</span></a>
+<span><span>邮箱</span><span class="todo">待填</span></span>
+<span><span>微信</span><span class="todo">待填</span></span>
 </div></div></section>
-<section><div class="container"><div class="callout reveal"><h3>V6 已经具备长期维护的基本骨架。</h3><p>以后新增一个项目、一篇实验日志、一个代码片段，都不需要重做首页。只要往对应模块里继续添加内容，这个站点就会越来越像真正的个人技术品牌。</p></div></div></section>
+
 </main>
-<footer><div class="container footer-row"><span>© 2026 DKane99 · Dylan Kane</span><span>Anonymous Tech Brand · AI / Vision / Embedded / Robotics</span></div></footer>
-<div class="command" id="command"><div class="command-box"><div class="command-input"><span>⌘</span><input id="commandSearch" placeholder="输入目标：projects / notes / snippets / brand / github" autocomplete="off"/></div><div class="command-list">
-<div class="command-item" data-go="index.html"><span>品牌首页</span><kbd>home</kbd></div>
-<div class="command-item" data-go="projects.html"><span>项目详情</span><kbd>projects</kbd></div>
-<div class="command-item" data-go="notes.html"><span>Lab Notes</span><kbd>notes</kbd></div>
-<div class="command-item" data-go="snippets.html"><span>代码片段</span><kbd>snippets</kbd></div>
-<div class="command-item" data-go="brand.html"><span>品牌系统</span><kbd>brand</kbd></div>
-<div class="command-item" data-go="https://github.com/DKane99"><span>打开 GitHub</span><kbd>github</kbd></div>
-</div></div></div><script src="assets/script.js"></script></body></html>
+<footer><div class="wrap">
+<div class="foot-big">DKane99</div>
+<div class="foot-row">
+<span>© <span id="year">2026</span> Dylan Kane · DKane99</span>
+<span class="mono">Full-Stack / AI / Embedded / CAD / Video</span>
+<a href="resume.html">简历</a>
+<a href="https://github.com/DKane99">GitHub ↗</a>
+</div></div></footer>
+<script src="assets/script.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,24 +1,55 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>DKane99 · 为什么匿名技术人格更适合长期维护</title><meta name="description" content="个人技术品牌不一定需要绑定现实身份。对我来说，匿名化反而让站点更纯粹。"/><meta name="theme-color" content="#050814"/>
-<meta property="og:title" content="DKane99 · 为什么匿名技术人格更适合长期维护"/><meta property="og:description" content="个人技术品牌不一定需要绑定现实身份。对我来说，匿名化反而让站点更纯粹。"/>
-<meta property="og:image" content="https://dkane99.github.io/assets/og-cover.svg"/><meta property="og:type" content="website"/>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/><link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="assets/style.css"/>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DKane99 · 为什么我开始认真经营个人博客</title><meta name="description" content="项目会过期，记录不会。博客是给雇主、粉丝和未来的自己看的长期证据。">
+<meta name="theme-color" content="#101110">
+<meta property="og:title" content="DKane99 · 为什么我开始认真经营个人博客"><meta property="og:description" content="项目会过期，记录不会。博客是给雇主、粉丝和未来的自己看的长期证据。">
+<meta property="og:image" content="https://dkane99.github.io/assets/og-cover.svg"><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
 </head><body>
-<div class="scroll-progress" id="scrollProgress"></div><div class="grid-bg"></div><div class="noise"></div><div class="mouse-glow"></div><div class="orb a"></div><div class="orb b"></div>
-<div class="nav-wrap"><div class="container"><nav>
-<a class="brand" href="index.html"><div class="mark"><img src="assets/logo.svg" alt="DKane99 logo"/></div><div><small>Anonymous Tech Brand</small><strong>DKane99 / Dylan Kane</strong></div></a>
-<div class="nav-links"><a class="" href="index.html">品牌首页</a><a class="" href="projects.html">项目</a><a class="active" href="notes.html">Lab Notes</a><a class="" href="snippets.html">代码片段</a><a class="" href="brand.html">Brand</a></div><div class="nav-actions"><button class="icon-btn" id="commandBtn">⌘</button><button class="icon-btn" id="themeBtn">☾</button></div>
-</nav></div></div>
-<main><section class="container" style="padding-top:54px"><div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><a href="notes.html">Lab Notes</a><span>/</span><span>为什么匿名技术人格更适合长期维护</span></div><article class="article reveal"><div class="section-kicker">Lab Note</div><h1>为什么匿名技术人格更适合长期维护</h1><div class="article-meta"><span>Brand</span><span>Privacy</span><span>Identity</span></div><p class="lead">个人技术品牌不一定需要绑定现实身份。对我来说，匿名化反而让站点更纯粹。</p><h2>01 · 把现实身份和技术内容分开</h2><p>主页不需要承载所有个人信息。只要能让别人理解技术方向、项目能力和思考方式，就已经完成最重要的任务。</p><h2>02 · 更适合长期维护</h2><ul><li>可以随时添加项目，而不用改个人简历。</li><li>可以写实验日志，不用担心过度暴露现实信息。</li><li>可以让 GitHub、站点和视觉符号形成统一品牌。</li></ul><h2>03 · 品牌的核心不是“包装”</h2><p>真正长期有效的品牌，是让别人反复看到同一种技术取向、同一种表达方式和同一种做事方法。</p><blockquote>记录不是为了证明自己做过什么，而是为了让未来的自己更快重新进入这个问题。</blockquote><div class="cta" style="margin-top:32px"><a class="btn primary" href="notes.html">返回 Lab Notes</a><a class="btn" href="snippets.html">看代码片段</a></div></article></section></main>
-<footer><div class="container footer-row"><span>© 2026 DKane99 · Dylan Kane</span><span>Anonymous Tech Brand · AI / Vision / Embedded / Robotics</span></div></footer>
-<div class="command" id="command"><div class="command-box"><div class="command-input"><span>⌘</span><input id="commandSearch" placeholder="输入目标：projects / notes / snippets / brand / github" autocomplete="off"/></div><div class="command-list">
-<div class="command-item" data-go="index.html"><span>品牌首页</span><kbd>home</kbd></div>
-<div class="command-item" data-go="projects.html"><span>项目详情</span><kbd>projects</kbd></div>
-<div class="command-item" data-go="notes.html"><span>Lab Notes</span><kbd>notes</kbd></div>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img class="mark" src="assets/logo.svg" alt="DKane99 标志"><span>Dylan Kane<small>Full-Stack Engineer</small></span></a>
+<nav class="nav-links" id="navLinks"><a href="index.html">首页</a><a href="notes.html" class=active>博客</a><a href="works.html">项目</a><a href="videos.html">视频</a><a href="services.html">服务</a><a href="about.html">关于我</a></nav>
+<div class="nav-tools">
+<a class="tool-btn upload-btn" href="resume.html">查看简历</a>
+<a class="tool-btn" href="about.html#contact">联系我</a>
+<button class="tool-btn" id="themeBtn">深色</button>
+<button class="tool-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="打开菜单">菜单</button>
+</div></div></header>
+<main>
+
+<div class="wrap page-head"><div class="crumbs"><a href="index.html">Home</a> / <a href="notes.html">博客</a> / Note 03</div>
+<span class="label"><span class="dot"></span>Lab Note 03 · Brand / Privacy</span>
+<h1 style="max-width:20ch">为什么我开始认真经营个人博客</h1><p class="lead">项目会过期，记录不会。博客是给雇主、粉丝和未来的自己看的长期证据。</p></div>
+<div class="wrap"><article class="article"><h2><span class="no">01</span>求职时，博客是证据</h2><p>简历上写「熟悉嵌入式」是一句话，博客里一篇 PID 调参复盘是证据。雇主能看到你怎么定义问题、怎么验证、怎么收尾。</p>
+<h2><span class="no">02</span>做视频时，博客是沉淀</h2><p>视频负责传播，博客负责留存。观众看完视频想查方法细节，落点就是文章；文章又反过来给视频提供选题。</p>
+<h2><span class="no">03</span>获客时，博客是信任</h2><p>客户下单前会先看你做过什么。案例文章写清过程和结果，比一句「专业靠谱」有用得多。</p>
+<blockquote>记录不是为了证明自己做过什么，而是为了让未来的自己更快重新进入这个问题。</blockquote>
+<div class="next-nav"><a href="notes.html"><span class="k">← 全部日志</span><span class="t">博客</span></a>
+<a href="note-system-thinking.html"><span class="k">下一篇 →</span><span class="t">为什么我更在意系统是否跑通</span></a></div>
+</article></div>
+
+</main>
+<footer><div class="wrap">
+<div class="foot-big">DKane99</div>
+<div class="foot-row">
+<span>© <span id="year">2026</span> DKane99 · Dylan Kane</span>
+<span class="mono">AI / Vision / Embedded / Robotics</span>
+<a href="resume.html">简历</a>
+<a href="https://github.com/DKane99">GitHub ↗</a>
+</div></div></footer>
+<div class="command" id="command" role="dialog" aria-label="命令面板"><div class="command-box">
+<div class="command-input"><span class="accent">⌘</span><input id="commandSearch" placeholder="去哪：projects / notes / snippets / brand / github" autocomplete="off"></div>
+<div class="command-list">
+<div class="command-item" data-go="index.html"><span>首页</span><kbd>home</kbd></div>
+<div class="command-item" data-go="projects.html"><span>项目</span><kbd>projects</kbd></div>
+<div class="command-item" data-go="notes.html"><span>博客</span><kbd>notes</kbd></div>
 <div class="command-item" data-go="snippets.html"><span>代码片段</span><kbd>snippets</kbd></div>
-<div class="command-item" data-go="brand.html"><span>品牌系统</span><kbd>brand</kbd></div>
+<div class="command-item" data-go="brand.html"><span>Brand</span><kbd>brand</kbd></div>
 <div class="command-item" data-go="https://github.com/DKane99"><span>打开 GitHub</span><kbd>github</kbd></div>
-</div></div></div><script src="assets/script.js"></script></body></html>
+</div></div></div>
+<script src="assets/script.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

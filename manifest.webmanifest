@@ -1,9 +1,9 @@
 {
-  "name": "DKane99 · Dylan Kane",
+  "name": "DKane99",
   "short_name": "DKane99",
-  "start_url": "/",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050814",
-  "theme_color": "#050814",
-  "icons": []
+  "background_color": "#101110",
+  "theme_color": "#101110",
+  "icons": [{"src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml"}]
 }
